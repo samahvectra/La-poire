@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>La Poire</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo+Play:wght@200..1000&amp;display=swap" rel="stylesheet" />
+  </link>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const buttonRight = document.getElementById('next');
+      const buttonLeft = document.getElementById('prev');
+      const slider = document.getElementById('slider');
+
+      buttonRight.addEventListener('click', function () {
+        slider.scrollLeft += 950;
+      });
+
+      buttonLeft.addEventListener('click', function () {
+        slider.scrollLeft -= 950;
+      });
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      const buttonUp = document.querySelector('.buttonup');
+      buttonUp.addEventListener('click', function (event) {
+        event.preventDefault();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+  </script>
+
+
+</head>
+
+
+<body>
+  <header>
+
+    <div class="Location-header">
+      <i class="fa-solid fa-location-dot"></i>
+      <a href="#">Location</a>
+      <i class="fa-solid fa-chevron-down"></i>
+      <a href="#">عربي</a>
+
+    </div>
+    <div class="Home-Logo">
+      <img alt="La Poire" src="https://lapoire.online/_next/image?url=%2Fimages%2Fmain-logo.png&amp;w=256&amp;q=75" />
+    </div>
+    <div class="user-inputs">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <div class="icon-badge">
+        <i class="fa-solid fa-heart"></i>
+        <span class="badge">0</span>
+      </div>
+      <i class="fa-solid fa-user"></i>
+      <div class="icon-badge">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span class="badge">0</span>
+      </div>
+    </div>
+  </header>
+  <div class="sec-nav">
+    <ul class="sec-nav-list">
+      <li><a href="#">Summer</a></li>
+      <li><a href="#">Halawet El Mouled</a></li>
+      <li class="dropdown">
+        <a href="#">Menu <i class="fa-solid fa-chevron-down"></i></a>
+        <ul class="dropdown-menu">
+          <li><a href="./tortes.html">Tortes</a></li>
+          <li><a href="./gataux.html">Gateaux</a></li>
+          <li><a href="./chocolates.html">Chocolates</a></li>
+          <li><a href="./sharebox.html">Shareable Boxes</a></li>
+          <li><a href="./bakery.html">Bakery</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Special Orders</a></li>
+      <li><a href="#">The Company</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <div class="container">
+      <div class="home-img">
+        <img alt="Home Banner" src="./2333.jpeg" />
+      </div>
+    </div>
+    <div class="welcome">
+      <h1>Enjoy Our Delicious Categories</h1>
+    </div>
+    <div class="products">
+      <h1>Best Sellers</h1>
+      <div class="slider">
+        <button id="prev"><i class="fa-solid fa-chevron-left"></i></button>
+        <div id="slider" class="products-list">
+          <div class="product-card">
+            <img alt="" src="./home page/1pro.png" />
+            <h3>Chocolate Éclair</h3>
+            <p>65 EGP</p>
+          </div>
+          <div class="product-card">
+            <img alt="" src="./home page/2pro.png" />
+            <h3>Chocolate Boule</h3>
+            <p>60 EGP</p>
+          </div>
+          <div class="product-card">
+            <img alt="" src="./home page/3pro.png" />
+            <h3>Krunchoco</h3>
+            <p>595 EGP</p>
+          </div>
+          <div class="product-card">
+            <img alt="" src="./home page/4pro.png" />
+            <h3>Chocolate Delice</h3>
+            <p>850 EGP</p>
+          </div>
+        </div>
+        <button class="next" id="next"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+    <div class="categories">
+    </div>
+    <div class="home-img2">
+      <img alt="Home Banner" src="./home page/2.jpg" />
+    </div>
+    <div class="blogs">
+      <div class="blog">
+        <img alt="Catering" src="./home page/blog.jpg" />
+        <div class="blog-content">
+          <h2>Catering</h2>
+          <p>Whether you’re hosting a small family gathering, an engagement celebration or a formal corporate function,
+            prepared foods from La Poire will meet your expectations.</p>
+          <a class="btn" href="#">More Info</a>
+        </div>
+      </div>
+      <div class="blog">
+        <img alt="The sweet spot is LaPoire" src="./home page/blog2.jpg" />
+        <div class="blog-content">
+          <h2>The sweet spot is LaPoire</h2>
+          <p>Tis the season.. Enjoy Day this year like no other with La Poire’s products</p>
+          <a class="btn" href="#">Shop Now</a>
+        </div>
+      </div>
+      <div class="blog">
+        <img alt="Customize your Cake" src="./home page/blog3.jpg" />
+        <div class="blog-content">
+          <h2>Customize your Cake</h2>
+          <p>Indulge in the sweetest creations: Customized cakes crafted just for you!</p>
+          <a class="btn" href="#">Download Menu</a>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <h3>Categories</h3>
+        <ul>
+          <li><a href="./tortes.html">Tortes</a></li>
+          <li><a href="./gataux.html">Gateaux</a></li>
+          <li><a href="./chocolates.html">Chocolates</a></li>
+          <li><a href="./sharebox.html">Shareable Boxes</a></li>
+          <li><a href="./bakery.html">Bakery</a></li>
+          <button class="buttonup">
+            ↑
+          </button>
+
+        </ul>
+      </div>
+
+      <div class="footer-center">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Stores</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-right">
+        <h3>Subscribe Us</h3>
+        <p>Don't Miss Out Our Latest Updates</p>
+        <input type="email" placeholder="Enter Your Email" />
+        <button type="submit">Submit</button>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank">Facebook</a>
+          <a href="https://instagram.com" target="_blank">Instagram</a>
+        </div>
+        <p>Call: 19515</p>
+        <p>Opening Hours: 9 AM to 11 PM, all week days</p>
+        <div class="app-links">
+          <a href="#">Google Play</a>
+          <a href="#">App Store</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footerBottom">
+      <p> &copy;<a href="https://samahvectra.github.io/website/"><span class="designer">Mohamed Atef | </span></a>
+        All Rights Reserved</p>
+    </div>
+  </footer>
+
+
+</body>
+
+</html>
